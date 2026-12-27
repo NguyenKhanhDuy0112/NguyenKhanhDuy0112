@@ -8,7 +8,7 @@ I'm a full-stack developer from Vietnam 🇻🇳, building web applications sinc
 - 💅 **UI:** Tailwind CSS, SCSS, Material UI, Ant Design
 - 🧠 **State management:** Redux Toolkit, RTK Query, React Query, Zustand
 - ⚙️ **Back end:** Node.js, NestJS, PHP, Laravel, WordPress, microservices
-- 🗄️ **Databases:** PostgreSQL, MySQL
+- 🗄️ **Databases:** PostgreSQL, MySQL, MongoDB
 - 📨 **Caching and messaging:** Redis, RabbitMQ
 - 🚀 **DevOps and cloud:** Docker, GCP, CI/CD (GitHub Actions, GitLab CI), Ubuntu VPS
 - 📊 **Monitoring:** ELK, Grafana
