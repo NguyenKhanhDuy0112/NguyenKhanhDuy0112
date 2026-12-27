@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-label="Duy Nguyen, full-stack developer">
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #fff; text-anchor: middle; }
+    .name { font-size: 46px; font-weight: 700; }
+    .line { font-size: 22px; opacity: 0; animation: show 12s infinite; }
+    .l2 { animation-delay: 4s; } .l3 { animation-delay: 8s; }
+    @keyframes show { 0% { opacity: 0; transform: translateY(10px); } 4%, 29% { opacity: 1; transform: none; } 33%, 100% { opacity: 0; transform: translateY(-10px); } }
+    .wave { fill: #fff; animation: drift 9s linear infinite; }
+    .w2 { animation-duration: 14s; animation-direction: reverse; }
+    @keyframes drift { to { transform: translateX(-900px); } }
+    @media (prefers-reduced-motion: reduce) { .wave, .line { animation: none; } .l1 { opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="900" height="240" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="900" height="240" fill="url(#bg)"/>
+    <path class="wave" opacity=".12" d="M0 195 Q112 165 225 195 T450 195 T675 195 T900 195 T1125 195 T1350 195 T1575 195 T1800 195 V240 H0Z"/>
+    <path class="wave w2" opacity=".16" d="M0 212 Q225 184 450 212 T900 212 T1350 212 T1800 212 V240 H0Z"/>
+    <text class="name" x="450" y="98">Duy Nguyen</text>
+    <text class="line l1" x="450" y="146">Full-stack developer</text>
+    <text class="line l2" x="450" y="146">Building scalable web apps since 2022</text>
+    <text class="line l3" x="450" y="146">Always learning, always shipping</text>
+  </g>
+</svg>
